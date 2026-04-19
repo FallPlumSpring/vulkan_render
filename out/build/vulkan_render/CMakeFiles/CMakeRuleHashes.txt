@@ -1,0 +1,10 @@
+# Hashes of file build rules.
+cb546d09309dbe9f1842c2cb365ca47c E:/vulkan_render/Resource/Shader/00_hello_triangle.frag.spv
+f2c7c2c4eb9a80bdd1c409a117a91645 E:/vulkan_render/Resource/Shader/00_hello_triangle.vert.spv
+2f7fced9857289238f23475ae4f3e320 E:/vulkan_render/Resource/Shader/01_hello_buffer.frag.spv
+be8085026f36e30f18ed0aba0354573e E:/vulkan_render/Resource/Shader/01_hello_buffer.vert.spv
+2f3d27f16087533ed696e44d21e1e4da E:/vulkan_render/Resource/Shader/02_description_set.frag.spv
+06148c1bd48210d4e60b325616bfa6b4 E:/vulkan_render/Resource/Shader/02_description_set.vert.spv
+6c0e5371741b4bab48782e715b5f1ae8 E:/vulkan_render/Resource/Shader/03_unlit_material.frag.spv
+e6ee762fe579567d0d5af7c484030b87 E:/vulkan_render/Resource/Shader/03_unlit_material.vert.spv
+c3999a8ab35ba259a715c33b0afcd9c4 Platform/External/glfw/src/CMakeFiles/update_mappings

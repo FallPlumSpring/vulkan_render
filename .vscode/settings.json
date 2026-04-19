@@ -1,0 +1,10 @@
+{
+    "liveServer.settings.multiRootWorkspaceName": "vulkan_render",
+    "cmake.defaultBuildTarget": "SandBox",
+    "cmake.defaultLaunchTarget": "SandBox",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/Platform/Public",
+        "${workspaceFolder}/Core/Public",
+        "D:/apps_own/vulkan/include"
+    ]
+}   

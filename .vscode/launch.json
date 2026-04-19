@@ -1,0 +1,119 @@
+{
+    "version": "0.2.0",
+    "inputs": [
+        {
+            "id": "debugTarget",
+            "type": "pickString",
+            "description": "选择要调试的程序",
+            "options": [
+                "SandBox",
+                "FirstCube",
+                "Texture",
+                "ECS",
+                "Render",
+                "RenderTarget"
+            ],
+            "default": "SandBox"
+        }
+    ],
+    "configurations": [
+        {
+            "name": "Debug: 选择程序",
+            "type": "cppdbg",
+            "request": "launch",
+            "preLaunchTask": "构建: 选择程序 (CMake)",
+            "program": "${workspaceFolder}/out/build/vulkan_render/bin/${input:debugTarget}.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/out/build/vulkan_render/bin",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/mingw64/bin/gdb.exe"
+        },
+        {
+            "name": "Debug Texture",
+            "type": "cppdbg",
+            "request": "launch",
+            "preLaunchTask": "构建: Texture (CMake)",
+            "program": "${workspaceFolder}/out/build/vulkan_render/bin/Texture.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/out/build/vulkan_render/bin",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/mingw64/bin/gdb.exe"
+        },
+        {
+            "name": "Debug SandBox",
+            "type": "cppdbg",
+            "request": "launch",
+            "preLaunchTask": "构建: SandBox (CMake)",
+            "program": "${workspaceFolder}/out/build/vulkan_render/bin/SandBox.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/out/build/vulkan_render/bin",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/mingw64/bin/gdb.exe"
+        },
+        {
+            "name": "Debug FirstCube",
+            "type": "cppdbg",
+            "request": "launch",
+            "preLaunchTask": "构建: FirstCube (CMake)",
+            "program": "${workspaceFolder}/out/build/vulkan_render/bin/FirstCube.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/out/build/vulkan_render/bin",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/mingw64/bin/gdb.exe"
+        },
+        {
+            "name": "Debug ECS",
+            "type": "cppdbg",
+            "request": "launch",
+            "preLaunchTask": "构建: ECS (CMake)",
+            "program": "${workspaceFolder}/out/build/vulkan_render/bin/ECS.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/out/build/vulkan_render/bin",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/mingw64/bin/gdb.exe"
+        },
+        {
+            "name": "Debug Render",
+            "type": "cppdbg",
+            "request": "launch",
+            "preLaunchTask": "构建: Render (CMake)",
+            "program": "${workspaceFolder}/out/build/vulkan_render/bin/Render.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/out/build/vulkan_render/bin",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/mingw64/bin/gdb.exe"
+        },
+        {
+            "name": "Debug RenderTarget",
+            "type": "cppdbg",
+            "request": "launch",
+            "preLaunchTask": "构建: RenderTarget (CMake)",
+            "program": "${workspaceFolder}/out/build/vulkan_render/bin/RenderTarget.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/out/build/vulkan_render/bin",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "D:/mingw64/bin/gdb.exe"
+        }
+    ]
+}

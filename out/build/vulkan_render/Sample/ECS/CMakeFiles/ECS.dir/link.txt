@@ -1,0 +1,3 @@
+D:\apps_own\cmake\bin\cmake.exe -E rm -f CMakeFiles\ECS.dir/objects.a
+D:\mingw64\bin\ar.exe qc CMakeFiles\ECS.dir/objects.a @CMakeFiles\ECS.dir\objects1.rsp
+D:\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\ECS.dir/objects.a -Wl,--no-whole-archive -o ..\..\bin\ECS.exe -Wl,--out-implib,..\..\lib\libECS.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\ECS.dir\linkLibs.rsp

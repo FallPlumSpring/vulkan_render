@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "../lib/libve_core.a"
+  "../lib/libve_core.pdb"
+  "CMakeFiles/ve_core.dir/Private/AdApplication.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/AdApplication.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/ECS/AdEntity.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/ECS/AdEntity.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/ECS/AdNode.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/ECS/AdNode.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/ECS/AdScene.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/ECS/AdScene.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/ECS/AdUUID.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/ECS/AdUUID.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/ECS/Component/AdLookAtCameraComponent.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/ECS/Component/AdLookAtCameraComponent.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/ECS/System/AdBaseMaterialSystem.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/ECS/System/AdBaseMaterialSystem.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/ECS/System/AdMaterialSystem.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/ECS/System/AdMaterialSystem.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/ECS/System/AdUnlitMaterialSystem.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/ECS/System/AdUnlitMaterialSystem.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/render/AdMaterial.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/render/AdMaterial.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/render/AdMesh.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/render/AdMesh.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/render/AdRender.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/render/AdRender.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/render/AdRenderContext.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/render/AdRenderContext.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/render/AdRenderTarget.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/render/AdRenderTarget.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/render/AdSampler.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/render/AdSampler.cpp.obj.d"
+  "CMakeFiles/ve_core.dir/Private/render/AdTexture.cpp.obj"
+  "CMakeFiles/ve_core.dir/Private/render/AdTexture.cpp.obj.d"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/ve_core.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

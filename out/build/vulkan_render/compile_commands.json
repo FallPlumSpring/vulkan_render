@@ -1,0 +1,344 @@
+[
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\AdLog.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\AdLog.cpp",
+  "file": "E:/vulkan_render/Platform/Private/AdLog.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/AdLog.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\AdWindow.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\AdWindow.cpp",
+  "file": "E:/vulkan_render/Platform/Private/AdWindow.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/AdWindow.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Window\\AdGLFWwindow.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Window\\AdGLFWwindow.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Window/AdGLFWwindow.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Window/AdGLFWwindow.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\AdGraphicContext.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\AdGraphicContext.cpp",
+  "file": "E:/vulkan_render/Platform/Private/AdGraphicContext.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/AdGraphicContext.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKGraphicContext.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKGraphicContext.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKGraphicContext.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKGraphicContext.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKDevice.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKDevice.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKDevice.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKDevice.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKQueue.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKQueue.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKQueue.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKQueue.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKSwapChain.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKSwapChain.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKSwapChain.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKSwapChain.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKRenderPass.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKRenderPass.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKRenderPass.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKRenderPass.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKFrameBuffer.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKFrameBuffer.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKFrameBuffer.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKFrameBuffer.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKImageView.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKImageView.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKImageView.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKImageView.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKPipeline.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKPipeline.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKPipeline.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKPipeline.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKCommandBuffer.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKCommandBuffer.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKCommandBuffer.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKCommandBuffer.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKImage.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKImage.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKImage.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKImage.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\AdGeometryUtil.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\AdGeometryUtil.cpp",
+  "file": "E:/vulkan_render/Platform/Private/AdGeometryUtil.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/AdGeometryUtil.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdVKBuffer.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdVKBuffer.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdVKBuffer.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdVKBuffer.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Graphic\\AdDescriptorSet.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Graphic\\AdDescriptorSet.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Graphic/AdDescriptorSet.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Graphic/AdDescriptorSet.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DGLFW_DLL -Dve_platform_EXPORTS @CMakeFiles/ve_platform.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_platform.dir\\Private\\Event\\AdEventDispatcher.cpp.obj -c E:\\vulkan_render\\Platform\\Private\\Event\\AdEventDispatcher.cpp",
+  "file": "E:/vulkan_render/Platform/Private/Event/AdEventDispatcher.cpp",
+  "output": "Platform/CMakeFiles/ve_platform.dir/Private/Event/AdEventDispatcher.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\context.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\context.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/context.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/context.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\init.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\init.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/init.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/init.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\input.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\input.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/input.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/input.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\monitor.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\monitor.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/monitor.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/monitor.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\vulkan.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\vulkan.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/vulkan.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/vulkan.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\window.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\window.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/window.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/window.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\win32_init.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\win32_init.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/win32_init.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/win32_init.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\win32_joystick.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\win32_joystick.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/win32_joystick.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/win32_joystick.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\win32_monitor.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\win32_monitor.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/win32_monitor.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/win32_monitor.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\win32_time.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\win32_time.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/win32_time.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/win32_time.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\win32_thread.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\win32_thread.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/win32_thread.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/win32_thread.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\win32_window.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\win32_window.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/win32_window.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/win32_window.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\wgl_context.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\wgl_context.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/wgl_context.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/wgl_context.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\egl_context.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\egl_context.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/egl_context.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/egl_context.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src",
+  "command": "D:\\mingw64\\bin\\gcc.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -DUNICODE -DWINVER=0x0501 -D_GLFW_USE_CONFIG_H -D_UNICODE -Dglfw_EXPORTS @CMakeFiles/glfw.dir/includes_C.rsp -g -std=gnu99 -Wall -Wdeclaration-after-statement -o CMakeFiles\\glfw.dir\\osmesa_context.c.obj -c E:\\vulkan_render\\Platform\\External\\glfw\\src\\osmesa_context.c",
+  "file": "E:/vulkan_render/Platform/External/glfw/src/osmesa_context.c",
+  "output": "Platform/External/glfw/src/CMakeFiles/glfw.dir/osmesa_context.c.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Platform/External/glm",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 -Dglm_shared_EXPORTS @CMakeFiles/glm_shared.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\glm_shared.dir\\detail\\glm.cpp.obj -c E:\\vulkan_render\\Platform\\External\\glm\\detail\\glm.cpp",
+  "file": "E:/vulkan_render/Platform/External/glm/detail/glm.cpp",
+  "output": "Platform/External/glm/CMakeFiles/glm_shared.dir/detail/glm.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\AdApplication.cpp.obj -c E:\\vulkan_render\\Core\\Private\\AdApplication.cpp",
+  "file": "E:/vulkan_render/Core/Private/AdApplication.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/AdApplication.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\render\\AdRenderContext.cpp.obj -c E:\\vulkan_render\\Core\\Private\\render\\AdRenderContext.cpp",
+  "file": "E:/vulkan_render/Core/Private/render/AdRenderContext.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/render/AdRenderContext.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\render\\AdRenderTarget.cpp.obj -c E:\\vulkan_render\\Core\\Private\\render\\AdRenderTarget.cpp",
+  "file": "E:/vulkan_render/Core/Private/render/AdRenderTarget.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/render/AdRenderTarget.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\render\\AdMesh.cpp.obj -c E:\\vulkan_render\\Core\\Private\\render\\AdMesh.cpp",
+  "file": "E:/vulkan_render/Core/Private/render/AdMesh.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/render/AdMesh.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\render\\AdTexture.cpp.obj -c E:\\vulkan_render\\Core\\Private\\render\\AdTexture.cpp",
+  "file": "E:/vulkan_render/Core/Private/render/AdTexture.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/render/AdTexture.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\render\\AdRender.cpp.obj -c E:\\vulkan_render\\Core\\Private\\render\\AdRender.cpp",
+  "file": "E:/vulkan_render/Core/Private/render/AdRender.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/render/AdRender.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\ECS\\AdUUID.cpp.obj -c E:\\vulkan_render\\Core\\Private\\ECS\\AdUUID.cpp",
+  "file": "E:/vulkan_render/Core/Private/ECS/AdUUID.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/ECS/AdUUID.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\ECS\\AdNode.cpp.obj -c E:\\vulkan_render\\Core\\Private\\ECS\\AdNode.cpp",
+  "file": "E:/vulkan_render/Core/Private/ECS/AdNode.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/ECS/AdNode.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\ECS\\AdScene.cpp.obj -c E:\\vulkan_render\\Core\\Private\\ECS\\AdScene.cpp",
+  "file": "E:/vulkan_render/Core/Private/ECS/AdScene.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/ECS/AdScene.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\ECS\\AdEntity.cpp.obj -c E:\\vulkan_render\\Core\\Private\\ECS\\AdEntity.cpp",
+  "file": "E:/vulkan_render/Core/Private/ECS/AdEntity.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/ECS/AdEntity.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\render\\AdMaterial.cpp.obj -c E:\\vulkan_render\\Core\\Private\\render\\AdMaterial.cpp",
+  "file": "E:/vulkan_render/Core/Private/render/AdMaterial.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/render/AdMaterial.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\ECS\\Component\\AdLookAtCameraComponent.cpp.obj -c E:\\vulkan_render\\Core\\Private\\ECS\\Component\\AdLookAtCameraComponent.cpp",
+  "file": "E:/vulkan_render/Core/Private/ECS/Component/AdLookAtCameraComponent.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/ECS/Component/AdLookAtCameraComponent.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\ECS\\System\\AdBaseMaterialSystem.cpp.obj -c E:\\vulkan_render\\Core\\Private\\ECS\\System\\AdBaseMaterialSystem.cpp",
+  "file": "E:/vulkan_render/Core/Private/ECS/System/AdBaseMaterialSystem.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/ECS/System/AdBaseMaterialSystem.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\render\\AdSampler.cpp.obj -c E:\\vulkan_render\\Core\\Private\\render\\AdSampler.cpp",
+  "file": "E:/vulkan_render/Core/Private/render/AdSampler.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/render/AdSampler.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\ECS\\System\\AdUnlitMaterialSystem.cpp.obj -c E:\\vulkan_render\\Core\\Private\\ECS\\System\\AdUnlitMaterialSystem.cpp",
+  "file": "E:/vulkan_render/Core/Private/ECS/System/AdUnlitMaterialSystem.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/ECS/System/AdUnlitMaterialSystem.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Core",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ve_core.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ve_core.dir\\Private\\ECS\\System\\AdMaterialSystem.cpp.obj -c E:\\vulkan_render\\Core\\Private\\ECS\\System\\AdMaterialSystem.cpp",
+  "file": "E:/vulkan_render/Core/Private/ECS/System/AdMaterialSystem.cpp",
+  "output": "Core/CMakeFiles/ve_core.dir/Private/ECS/System/AdMaterialSystem.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Sample/SandBox",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/SandBox.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SandBox.dir\\Main.cpp.obj -c E:\\vulkan_render\\Sample\\SandBox\\Main.cpp",
+  "file": "E:/vulkan_render/Sample/SandBox/Main.cpp",
+  "output": "Sample/SandBox/CMakeFiles/SandBox.dir/Main.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Sample/SandBox",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/SandBox.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\SandBox.dir\\AdEventTesting.cpp.obj -c E:\\vulkan_render\\Sample\\SandBox\\AdEventTesting.cpp",
+  "file": "E:/vulkan_render/Sample/SandBox/AdEventTesting.cpp",
+  "output": "Sample/SandBox/CMakeFiles/SandBox.dir/AdEventTesting.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Sample/FirstCube",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/FirstCube.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\FirstCube.dir\\Main.cpp.obj -c E:\\vulkan_render\\Sample\\FirstCube\\Main.cpp",
+  "file": "E:/vulkan_render/Sample/FirstCube/Main.cpp",
+  "output": "Sample/FirstCube/CMakeFiles/FirstCube.dir/Main.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Sample/Texture",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/Texture.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Texture.dir\\Main.cpp.obj -c E:\\vulkan_render\\Sample\\Texture\\Main.cpp",
+  "file": "E:/vulkan_render/Sample/Texture/Main.cpp",
+  "output": "Sample/Texture/CMakeFiles/Texture.dir/Main.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Sample/ECS",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/ECS.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ECS.dir\\Main.cpp.obj -c E:\\vulkan_render\\Sample\\ECS\\Main.cpp",
+  "file": "E:/vulkan_render/Sample/ECS/Main.cpp",
+  "output": "Sample/ECS/CMakeFiles/ECS.dir/Main.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Sample/Render",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/Render.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Render.dir\\Main.cpp.obj -c E:\\vulkan_render\\Sample\\Render\\Main.cpp",
+  "file": "E:/vulkan_render/Sample/Render/Main.cpp",
+  "output": "Sample/Render/CMakeFiles/Render.dir/Main.cpp.obj"
+},
+{
+  "directory": "E:/vulkan_render/out/build/vulkan_render/Sample/RenderTarget",
+  "command": "D:\\mingw64\\bin\\g++.exe -DAD_DEFINE_RES_ROOT_DIR=\\\"E:/vulkan_render/Resource/\\\" -DAD_ENGINE_PLATFORM_WIN32 @CMakeFiles/RenderTarget.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\RenderTarget.dir\\Main.cpp.obj -c E:\\vulkan_render\\Sample\\RenderTarget\\Main.cpp",
+  "file": "E:/vulkan_render/Sample/RenderTarget/Main.cpp",
+  "output": "Sample/RenderTarget/CMakeFiles/RenderTarget.dir/Main.cpp.obj"
+}
+]

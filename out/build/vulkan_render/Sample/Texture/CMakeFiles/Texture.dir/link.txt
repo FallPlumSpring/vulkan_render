@@ -1,0 +1,3 @@
+D:\apps_own\cmake\bin\cmake.exe -E rm -f CMakeFiles\Texture.dir/objects.a
+D:\mingw64\bin\ar.exe qc CMakeFiles\Texture.dir/objects.a @CMakeFiles\Texture.dir\objects1.rsp
+D:\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\Texture.dir/objects.a -Wl,--no-whole-archive -o ..\..\bin\Texture.exe -Wl,--out-implib,..\..\lib\libTexture.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Texture.dir\linkLibs.rsp

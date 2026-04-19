@@ -1,0 +1,3 @@
+D:\apps_own\cmake\bin\cmake.exe -E rm -f CMakeFiles\FirstCube.dir/objects.a
+D:\mingw64\bin\ar.exe qc CMakeFiles\FirstCube.dir/objects.a @CMakeFiles\FirstCube.dir\objects1.rsp
+D:\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\FirstCube.dir/objects.a -Wl,--no-whole-archive -o ..\..\bin\FirstCube.exe -Wl,--out-implib,..\..\lib\libFirstCube.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\FirstCube.dir\linkLibs.rsp

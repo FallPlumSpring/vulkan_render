@@ -1,0 +1,372 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						5,
+						6,
+						7
+					],
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "Platform",
+					"childIndexes" : 
+					[
+						2,
+						4
+					],
+					"jsonFile" : "directory-Platform-Debug-c4367f00623003809246.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "Platform",
+					"targetIndexes" : 
+					[
+						10
+					]
+				},
+				{
+					"build" : "Platform/External/glfw",
+					"childIndexes" : 
+					[
+						3
+					],
+					"jsonFile" : "directory-Platform.External.glfw-Debug-14256323fee392121723.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.0"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "Platform/External/glfw"
+				},
+				{
+					"build" : "Platform/External/glfw/src",
+					"jsonFile" : "directory-Platform.External.glfw.src-Debug-5489b5b81dd377f452f5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.0"
+					},
+					"parentIndex" : 2,
+					"projectIndex" : 1,
+					"source" : "Platform/External/glfw/src",
+					"targetIndexes" : 
+					[
+						6,
+						8
+					]
+				},
+				{
+					"build" : "Platform/External/glm",
+					"jsonFile" : "directory-Platform.External.glm-Debug-636037569d1ce46c2148.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 0,
+					"source" : "Platform/External/glm",
+					"targetIndexes" : 
+					[
+						7
+					]
+				},
+				{
+					"build" : "Core",
+					"jsonFile" : "directory-Core-Debug-b3854b2db255c35a81c1.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "Core",
+					"targetIndexes" : 
+					[
+						9
+					]
+				},
+				{
+					"build" : "Editor",
+					"jsonFile" : "directory-Editor-Debug-7a308ff03f205fcb7b81.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "Editor"
+				},
+				{
+					"build" : "Sample",
+					"childIndexes" : 
+					[
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					],
+					"jsonFile" : "directory-Sample-Debug-caed6328e2443eda527e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "Sample"
+				},
+				{
+					"build" : "Sample/SandBox",
+					"jsonFile" : "directory-Sample.SandBox-Debug-5ce3c5ffe40bd4b9e304.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 7,
+					"projectIndex" : 0,
+					"source" : "Sample/SandBox",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "Sample/FirstCube",
+					"jsonFile" : "directory-Sample.FirstCube-Debug-903e189e5b6c04f324af.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 7,
+					"projectIndex" : 0,
+					"source" : "Sample/FirstCube",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "Sample/Texture",
+					"jsonFile" : "directory-Sample.Texture-Debug-944d508b868d076a040c.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 7,
+					"projectIndex" : 0,
+					"source" : "Sample/Texture",
+					"targetIndexes" : 
+					[
+						5
+					]
+				},
+				{
+					"build" : "Sample/ECS",
+					"jsonFile" : "directory-Sample.ECS-Debug-cc49e4dc7cba8f245012.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 7,
+					"projectIndex" : 0,
+					"source" : "Sample/ECS",
+					"targetIndexes" : 
+					[
+						0
+					]
+				},
+				{
+					"build" : "Sample/Render",
+					"jsonFile" : "directory-Sample.Render-Debug-809aaa66507009b8071b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 7,
+					"projectIndex" : 0,
+					"source" : "Sample/Render",
+					"targetIndexes" : 
+					[
+						2
+					]
+				},
+				{
+					"build" : "Sample/RenderTarget",
+					"jsonFile" : "directory-Sample.RenderTarget-Debug-e05de506ff12644f8281.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.22"
+					},
+					"parentIndex" : 7,
+					"projectIndex" : 0,
+					"source" : "Sample/RenderTarget",
+					"targetIndexes" : 
+					[
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13
+					],
+					"name" : "VulkanEngine",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						7,
+						9,
+						10
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						2,
+						3
+					],
+					"name" : "GLFW",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						6,
+						8
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 11,
+					"id" : "ECS::@116c7f19ce06fc091b7d",
+					"jsonFile" : "target-ECS-Debug-295c07808f9ee028256b.json",
+					"name" : "ECS",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 9,
+					"id" : "FirstCube::@22191d0ab8ed56700c38",
+					"jsonFile" : "target-FirstCube-Debug-a33dbf3992e99544c9d8.json",
+					"name" : "FirstCube",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 12,
+					"id" : "Render::@3d4ab3b6b26c8e2dbaa7",
+					"jsonFile" : "target-Render-Debug-f02160e42b85a66bb5b2.json",
+					"name" : "Render",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 13,
+					"id" : "RenderTarget::@ded4dee3679b0eb00ba4",
+					"jsonFile" : "target-RenderTarget-Debug-dc698466f89b333e05e5.json",
+					"name" : "RenderTarget",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 8,
+					"id" : "SandBox::@07d2af709ebe7cebe019",
+					"jsonFile" : "target-SandBox-Debug-01bf8b20bd6e7bc5d3fc.json",
+					"name" : "SandBox",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 10,
+					"id" : "Texture::@4489bac90eb389c472dd",
+					"jsonFile" : "target-Texture-Debug-e62733566cfef1ea50ba.json",
+					"name" : "Texture",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "glfw::@ad7389fef29b2006dd00",
+					"jsonFile" : "target-glfw-Debug-53aacf34f63b516a0c0d.json",
+					"name" : "glfw",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 4,
+					"id" : "glm_shared::@1bd19b32cdd31e1443b6",
+					"jsonFile" : "target-glm_shared-Debug-d87a06fc619b87f1b0f3.json",
+					"name" : "glm_shared",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "update_mappings::@ad7389fef29b2006dd00",
+					"jsonFile" : "target-update_mappings-Debug-44ddd694711b87b67822.json",
+					"name" : "update_mappings",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 5,
+					"id" : "ve_core::@94795ff35dabbbd3a8ca",
+					"jsonFile" : "target-ve_core-Debug-2f517b375765ea9990ca.json",
+					"name" : "ve_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ve_platform::@be182d4d8601e04fa5cc",
+					"jsonFile" : "target-ve_platform-Debug-01955d921a154aeee058.json",
+					"name" : "ve_platform",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "E:/vulkan_render/out/build/vulkan_render",
+		"source" : "E:/vulkan_render"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

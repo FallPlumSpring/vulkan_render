@@ -1,0 +1,159 @@
+
+warning: Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[1] has VK_SAMPLE_COUNT_4_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+Objects: 3
+    [0] VkRenderPass 0x80000000008
+
+    [2] VkImage 0x130000000013
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[2] has VK_SAMPLE_COUNT_1_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[2] has VK_SAMPLE_COUNT_1_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+Objects: 3
+    [0] VkRenderPass 0x80000000008
+
+    [2] VkImage 0x60000000006
+
+warning: Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[2] has VK_SAMPLE_COUNT_1_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+warning: Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+warning: Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[2] has VK_SAMPLE_COUNT_1_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+Objects: 3
+    [0] VkRenderPass 0x80000000008
+
+
+21:31:55:403 [49728-39816] [T] [ AdVKFrameBuffer.cpp:47  ] - Recreate:Vulkan framebuffer0x180000000018 created successfully
+Validation Error: [ VUID-VkImageViewCreateInfo-subresourceRange-09594 ] | MessageID = 0xf91af181
+vkCreateImageView(): pCreateInfo Using format (VK_FORMAT_D32_SFLOAT) with aspect flags (VK_IMAGE_ASPECT_COLOR_BIT) but depth-only image formats must have the VK_IMAGE_ASPECT_DEPTH_BIT set.
+
+
+21:31:55:403 [49728-39816] [T] [ AdVKFrameBuffer.cpp:47  ] - Recreate:Vulkan framebuffer0x180000000018 created successfully
+
+
+21:31:55:403 [49728-39816] [T] [ AdVKFrameBuffer.cpp:47  ] - Recreate:Vulkan framebuffer0x180000000018 created successfully
+Validation Error: [ VUID-VkImageViewCreateInfo-subresourceRange-09594 ] | MessageID = 0xf91af181
+vkCreateImageView(): pCreateInfo Using format (VK_FORMAT_D32_SFLOAT) with aspect flags (VK_IMAGE_ASPECT_COLOR_BIT) but depth-only image formats must have the VK_IMAGE_ASPECT_DEPTH_BIT set.
+The Vulkan spec states: subresourceRange.aspectMask must be valid for the format the image was created with (https://docs.vulkan.org/spec/latest/chapters/resources.html#VUID-VkImageViewCreateInfo-subresourceRange-09594)
+
+Validation Error: [ VUID-VkImageViewCreateInfo-subresourceRange-09594 ] | MessageID = 0xf91af181
+
+The Vulkan spec states: subresourceRange.aspectMask must be valid for the format the image was created with (https://docs.vulkan.org/spec/latest/chapters/resources.html#VUID-VkImageViewCreateInfo-subresourceRange-09594)
+
+Validation Error: [ VUID-VkImageViewCreateInfo-subresourceRange-09594 ] | MessageID = 0xf91af181
+vkCreateImageView(): pCreateInfo Using format (VK_FORMAT_D32_SFLOAT) with aspect flags (VK_IMAGE_ASPECT_COLOR_BIT) but depth-only image formats must have the VK_IMAGE_ASPECT_DEPTH_BIT set.
+The Vulkan spec states: subresourceRange.aspectMask must be valid for the format the image was created with (https://docs.vulkan.org/spec/latest/chapters/resources.html#VUID-VkImageViewCreateInfo-subresourceRange-09594)
+Objects: 1
+    [0] VkImage 0x1b000000001b
+
+    [0] VkImage 0x1b000000001b
+
+warning: Validation Error: [ VUID-VkImageViewCreateInfo-subresourceRange-09594 ] | MessageID = 0xf91af181
+vkCreateImageView(): pCreateInfo Using format (VK_FORMAT_D32_SFLOAT) with aspect flags (VK_IMAGE_ASPECT_COLOR_BIT) but depth-only image formats must have the VK_IMAGE_ASPECT_DEPTH_BIT set.
+The Vulkan spec states: subresourceRange.aspectMask must be valid for the format the image was created with (https://docs.vulkan.org/spec/latest/chapters/resources.html#VUID-VkImageViewCreateInfo-subresourceRange-09594)
+
+warning: Validation Error: [ VUID-VkImageViewCreateInfo-subresourceRange-09594 ] | MessageID = 0xf91af181
+
+The Vulkan spec states: subresourceRange.aspectMask must be valid for the format the image was created with (https://docs.vulkan.org/spec/latest/chapters/resources.html#VUID-VkImageViewCreateInfo-subresourceRange-09594)
+
+warning: Validation Error: [ VUID-VkImageViewCreateInfo-subresourceRange-09594 ] | MessageID = 0xf91af181
+vkCreateImageView(): pCreateInfo Using format (VK_FORMAT_D32_SFLOAT) with aspect flags (VK_IMAGE_ASPECT_COLOR_BIT) but depth-only image formats must have the VK_IMAGE_ASPECT_DEPTH_BIT set.
+The Vulkan spec states: subresourceRange.aspectMask must be valid for the format the image was created with (https://docs.vulkan.org/spec/latest/chapters/resources.html#VUID-VkImageViewCreateInfo-subresourceRange-09594)
+Objects: 1
+    [0] VkImage 0x1b000000001b
+
+    [0] VkImage 0x1b000000001b
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[0] has VK_SAMPLE_COUNT_4_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[0] has VK_SAMPLE_COUNT_4_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+Objects: 3
+    [0] VkRenderPass 0x80000000008
+
+    [2] VkImage 0x190000000019
+
+warning: Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[0] has VK_SAMPLE_COUNT_4_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+warning: Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+warning: Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[0] has VK_SAMPLE_COUNT_4_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+Objects: 3
+    [0] VkRenderPass 0x80000000008
+
+    [2] VkImage 0x190000000019
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[1] has VK_SAMPLE_COUNT_4_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[1] has VK_SAMPLE_COUNT_4_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+Objects: 3
+    [0] VkRenderPass 0x80000000008
+
+    [2] VkImage 0x1b000000001b
+
+warning: Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[1] has VK_SAMPLE_COUNT_4_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+warning: Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+warning: Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[1] has VK_SAMPLE_COUNT_4_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+Objects: 3
+    [0] VkRenderPass 0x80000000008
+
+    [2] VkImage 0x1b000000001b
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[2] has VK_SAMPLE_COUNT_1_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+
+Validation Error: [ VUID-VkFramebufferCreateInfo-pAttachments-00881 ] | MessageID = 0x2ff52eec
+vkCreateFramebuffer(): pCreateInfo->pAttachments[2] has VK_SAMPLE_COUNT_1_BIT samples that do not match the Unhandled VkSampleCountFlagBits samples used by the corresponding attachment for VkRenderPass 0x80000000008.
+The Vulkan spec states: If flags does not include VK_FRAMEBUFFER_CREATE_IMAGELESS_BIT, each element of pAttachments must have been created with a samples value that matches the samples value specified by the corresponding VkAttachmentDescription in renderPass (https://docs.vulkan.org/spec/latest/chapters/renderpass.html#VUID-VkFramebufferCreateInfo-pAttachments-00881)
+Objects: 3
+    [0] VkRenderPass 0x80000000008
+

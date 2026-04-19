@@ -1,0 +1,20 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/vulkan_render/out/build/vulkan_render/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Platform/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Platform/External/glfw/src/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Platform/External/glm/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Core/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Editor/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Sample/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Sample/SandBox/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Sample/FirstCube/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Sample/Texture/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Sample/ECS/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Sample/Render/cmake_install.cmake",
+		"E:/vulkan_render/out/build/vulkan_render/Sample/RenderTarget/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
